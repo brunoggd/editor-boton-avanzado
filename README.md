@@ -26,3 +26,5 @@ Profundizar los conocimientos de JavaScript y CSS mediante la creación de una h
 **Bruno González**
 
 Estudiante de la Tecnicatura Universitaria en Programación.
+
+[GitHub](https://github.com/brunoggd)
